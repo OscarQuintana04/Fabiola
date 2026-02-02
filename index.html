@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para Fabiola ✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bokehCanvas"></canvas>
+  <canvas id="heartsCanvas"></canvas>
+
+  <main class="card">
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="content-wrapper">
+        <section id="screenMessage" class="screen active">
+          <div class="photo-container">
+            <img src="1.jpg" alt="Fabiola" class="round-photo">
+          </div>
+          <div class="badge">💌 Un mensaje especial</div>
+          <h1>Hola, <span class="name-shine">Fabiola Pilataxi</span> ✨</h1>
+          <p class="text">Mi Pequeña en este San Valentín no quiero prometerte perfección, solo verdad: te amo, te respeto y estoy dispuesto a esperar el tiempo que necesites. Si algún día decides intentarlo de nuevo conmigo, aquí estaré, con el mismo amor, pero con más calma y cuidado. ❤️</p>
+          <button id="btnNext" class="btn yes" type="button">Siguiente ✨</button>
+        </section>
+
+        <section id="screenQuestion" class="screen">
+          <div class="badge">💘 Pregunta importante</div>
+          <h1 class="font-special">Fabiola ✨</h1>
+          <div class="big-question">¿Quieres ser mi <span class="shine">San Valentín</span>?</div>
+          <div class="buttons">
+            <button id="btnSi" class="btn yes" type="button">¡Sí, acepto! 💖</button>
+            <button id="btnNo" class="btn no" type="button">No 🙈</button>
+          </div>
+        </section>
+
+        <section id="screenPlans" class="screen">
+          <div class="badge">🌷 Planes</div>
+          <h1 class="font-special">¿Qué plan prefieres? 💞</h1>
+          <div class="plan-grid">
+            <button class="plan" data-plan="Helado juntos 🍦" type="button">🍦<br>Helado</button>
+            <button class="plan" data-plan="Peli y Mimos 🎬" type="button">🎬<br>Peli</button>
+            <button class="plan" data-plan="Paseo de la mano 🌸" type="button">🌸<br>Paseo</button>
+          </div>
+          <p class="plan-result" id="planResult">Elige nuestro destino ✨</p>
+          <button id="btnCelebrate" class="btn yes" type="button">¡Confirmar Cita! 🎉</button>
+        </section>
+    </div>
+
+    <div class="phrase-style">
+        <p id="dynamicPhrase">Escribiendo algo lindo...</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
